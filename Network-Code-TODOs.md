@@ -1,9 +1,9 @@
 # So far...
-> Client can send messages to the server, but the server cannot send messages back to the client
->> (Proof of this in test 8)
+> - Client can send messages to the server, but the server cannot send messages back to the client
+>> - (Proof of this in test 8)
 
-> We have a network connection array for each network peer, which details all the connections that they have.
-> We have a network player array which is shared over all peers of the network
+> - We have a network connection array for each network peer, which details all the connections that they have.
+> - We have a network player array which is shared over all peers of the network
 
 ## So what's happening now?
 > - We are sync'ing the mNetworkPlayer arrays over all machines on the network.
