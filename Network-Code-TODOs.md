@@ -1,0 +1,3 @@
+# So far...
+> Client can send messages to the server, but the server cannot send messages back to the client
+----> (Proof of this in test 8)
