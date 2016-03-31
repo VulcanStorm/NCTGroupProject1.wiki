@@ -20,8 +20,8 @@
 
 
 ### Future Implementation?
-> Network Instantiation will be required. We need to add some way to create the same object on everyone's machine and assign the same network ID.
-> Also, we need to test whether game IDs are correctly assigned and maintained
-> .OPTIMISATION.
-> We need a send rate option. To improve performance, only sending messages at a desired time interval. Rather than every frame.
->> With this send rate, should come some way to easily synchronise position/rotation and other variables.
+> - Network Instantiation will be required. We need to add some way to create the same object on everyone's machine and assign the same network ID.
+> - Also, we need to test whether game IDs are correctly assigned and maintained
+> - .OPTIMISATION.
+> - We need a send rate option. To improve performance, only sending messages at a desired time interval. Rather than every frame.
+>> - With this send rate, should come some way to easily synchronise position/rotation and other variables.
